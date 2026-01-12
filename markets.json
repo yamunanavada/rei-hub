@@ -1,0 +1,4 @@
+{
+    "Austin": {"pop_growth": 2.1, "job_growth": 2.5, "rent_yield": 0.65},
+    "Tampa": {"pop_growth": 1.8, "job_growth": 2.2, "rent_yield": 0.72}
+}
